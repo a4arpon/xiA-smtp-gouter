@@ -1,0 +1,3 @@
+SERVER=mail-processor.xiaforge.com
+API_KEY=OXC_f3a4-5a6b-4d7a-b8c9-1234567890ab
+ATTACHMENT_DIRECTORY=/tmp/xia-smtp-go/attachments
